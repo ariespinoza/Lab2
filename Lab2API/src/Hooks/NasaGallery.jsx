@@ -4,7 +4,7 @@ import { useCounter } from "../Components/useCounter.js";
 import { Loading } from "../Loading.jsx";
 import { Card } from "../Card.jsx";
 
-export const CustomHook = () => {
+export const NasaGallery = () => {
 
   const [query, setQuery] = useState("galaxy");
 
@@ -34,7 +34,7 @@ export const CustomHook = () => {
 
   return (
     <>
-      <h1>Información API NASA</h1>
+      <h1>Información NASA</h1>
       <hr />
 
       <form onSubmit={handleSearch}>
