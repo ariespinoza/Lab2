@@ -1,8 +1,9 @@
 export const Loading = () => {
 
-    return (
-        <div className="alert alert-info text-center">
-            Loading...
-        </div>
-    )
-}
+  return (
+    <div style={{ marginTop: 15 }}>
+      <h3>Cargando...</h3>
+    </div>
+  );
+  
+};

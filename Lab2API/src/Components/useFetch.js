@@ -10,6 +10,7 @@ export const useFetch = ( url ) => {
 
     const getFetch = async () => {
         setState({ ...state, isLoading: true, });
+        
         const resp = await fetch(url);
         const data = await resp.json();
 

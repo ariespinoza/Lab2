@@ -1,0 +1,32 @@
+.nasaCard{
+  margin-top: 20px;
+  width: 500px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.08);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.nasaCard img{
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.cardContent{
+  padding: 15px;
+}
+
+.cardContent h2{
+  margin: 0 0 8px 0;
+}
+
+.date{
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+.desc{
+  font-size: 14px;
+  opacity: 0.8;
+}
