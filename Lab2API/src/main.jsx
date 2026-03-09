@@ -1,11 +1,13 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import './index.css'
+import './styles/index.css'
 import App from './App.jsx'
-import { NasaGallery } from "./Hooks/NasaGallery.jsx"
+import { NasaGallery } from "./Components/NasaGallery.jsx"
+import { CustomHook } from './Components/CustomHook.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <NasaGallery></NasaGallery>
+     {/* <CustomHook/> */}
+     <NasaGallery/>
   </StrictMode>,
 )
